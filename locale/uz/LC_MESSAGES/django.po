@@ -1,0 +1,295 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-06-26 15:48+0500\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+#: .\templates\index.html:10
+msgid ""
+"Rayyon kids Kindergarten - 2023 yildan beri yosh aqllarni tarbiyalab kelmoqda"
+msgstr ""
+
+#: .\templates\index.html:21
+msgid "Rayyon kids"
+msgstr ""
+
+#: .\templates\index.html:25 .\templates\index.html:334
+msgid "Bosh sahifa"
+msgstr ""
+
+#: .\templates\index.html:28 .\templates\index.html:335
+msgid "Biz haqimizda"
+msgstr ""
+
+#: .\templates\index.html:31 .\templates\index.html:336
+msgid "Dasturlar"
+msgstr ""
+
+#: .\templates\index.html:34 .\templates\index.html:337
+msgid "Aloqa"
+msgstr ""
+
+#: .\templates\index.html:53
+msgid "Tungi rejimni o\\"
+msgstr ""
+
+#: .\templates\index.html:74 .\templates\index.html:327
+msgid "Rayyon kids Bog'chasi"
+msgstr ""
+
+#: .\templates\index.html:75
+msgid "Har bir bola yorqin porlaydi"
+msgstr ""
+
+#: .\templates\index.html:76
+msgid ""
+"2023 yildan beri xavfsiz, mehribon muhitda o'yin, ijod va o'rganish orqali "
+"yosh aqllarni tarbiyalash."
+msgstr ""
+
+#: .\templates\index.html:78
+msgid "Farzodingizni ro'yxatdan o'tkazing"
+msgstr ""
+
+#: .\templates\index.html:79
+msgid "Ko'proq bilish"
+msgstr ""
+
+#: .\templates\index.html:84
+msgid "Bogchada oynayotgan bolalar"
+msgstr ""
+
+#: .\templates\index.html:99
+msgid "Rayyon kids Bog'chasi haqida"
+msgstr ""
+
+#: .\templates\index.html:100
+msgid ""
+"2023 yilda ajoyib erta bolalik ta'limini ta'minlash maqsadida tashkil etilgan"
+msgstr ""
+
+#: .\templates\index.html:108
+msgid "Bizning missiyamiz"
+msgstr ""
+
+#: .\templates\index.html:109
+msgid ""
+"Bolalar ishonchli, ijodiy shaxslarga aylanishlari, o'sishlari, o'rganishlari "
+"va rivojlanishlari uchun tarbiyalovchi, xavfsiz va rag'batlantiruvchi "
+"muhitni ta'minlash."
+msgstr ""
+
+#: .\templates\index.html:115
+msgid "Bizning jamiyatimiz"
+msgstr ""
+
+#: .\templates\index.html:116
+msgid ""
+"Biz har bir bolaning o'ziga xos kashfiyot va o'sish safarini qo'llab-"
+"quvvatlash uchun oilalar bilan mustahham hamkorlik qilishga ishonamiz."
+msgstr ""
+
+#: .\templates\index.html:122
+msgid "Bizning yondashuvimiz"
+msgstr ""
+
+#: .\templates\index.html:123
+msgid ""
+"O'yin asosidagi o'rganish orqali biz ijodkorlik, qiziquvchanlik va tanqidiy "
+"fikrlashni rag'batlantirish bilan birga ijtimoiy va hissiy ko'nikmalarni ham "
+"rivojlantirmoqdamiz."
+msgstr ""
+
+#: .\templates\index.html:127
+msgid "Sinfdagi bolalar"
+msgstr ""
+
+#: .\templates\index.html:137
+msgid "Bizning dasturlarimiz"
+msgstr ""
+
+#: .\templates\index.html:138
+msgid ""
+"Har bir yosh guruhining rivojlanish ehtiyojlarini qondirish uchun "
+"mo'ljallangan"
+msgstr ""
+
+#: .\templates\index.html:145
+msgid "Chaqaloqlar (2-3 yosh)"
+msgstr ""
+
+#: .\templates\index.html:146
+msgid ""
+"Xavfsiz muhitda tuzilgan o'yin va ijtimoiy munosabatlarga yumshoq kirish."
+msgstr ""
+
+#: .\templates\index.html:148
+msgid "Sezgir o'yin faoliyatlari"
+msgstr ""
+
+#: .\templates\index.html:149
+msgid "Asosiy ijtimoiy ko'nikmalarni rivojlantirish"
+msgstr ""
+
+#: .\templates\index.html:150
+msgid "Hojatxonaga o'rgatish yordami"
+msgstr ""
+
+#: .\templates\index.html:157
+msgid "Bog'cha (3-4 yosh)"
+msgstr ""
+
+#: .\templates\index.html:158
+msgid ""
+"Tuzilgan o'rganish orqali mustaqillikni qurish va rasmiy ta'limga tayyorlash."
+msgstr ""
+
+#: .\templates\index.html:160
+msgid "Savodxonlik va hisoblash ko'nikmalari"
+msgstr ""
+
+#: .\templates\index.html:161
+msgid "Ijodiy san'at va hunarmandchilik"
+msgstr ""
+
+#: .\templates\index.html:162
+msgid "Guruh faoliyatlari va jamoada ishlash"
+msgstr ""
+
+#: .\templates\index.html:169
+msgid "Maktabgacha (4-5 yosh)"
+msgstr ""
+
+#: .\templates\index.html:170
+msgid "Ilg'or o'rganish tushunchalari bilan maktabga tayyorlash dasturi."
+msgstr ""
+
+#: .\templates\index.html:172
+msgid "Ilg'or o'qish va matematika"
+msgstr ""
+
+#: .\templates\index.html:173
+msgid "Fan bilan tanishish"
+msgstr ""
+
+#: .\templates\index.html:174
+msgid "Liderlikni rivojlantirish"
+msgstr ""
+
+#: .\templates\index.html:185
+msgid "Bog'lanish"
+msgstr ""
+
+#: .\templates\index.html:186
+msgid ""
+"Farzodingizga eng yaxshi boshlanishni berishga tayyormisiz? Biz bilan "
+"bog'laning!"
+msgstr ""
+
+#: .\templates\index.html:195
+msgid "Otaning ismi"
+msgstr ""
+
+#: .\templates\index.html:200
+msgid "Onaning ismi"
+msgstr ""
+
+#: .\templates\index.html:206
+msgid "Bolaning jinsi"
+msgstr ""
+
+#: .\templates\index.html:208
+msgid "Jinsni tanlang"
+msgstr ""
+
+#: .\templates\index.html:209
+msgid "Erkak"
+msgstr ""
+
+#: .\templates\index.html:210
+msgid "Ayol"
+msgstr ""
+
+#: .\templates\index.html:214
+msgid "Bolaning yoshi"
+msgstr ""
+
+#: .\templates\index.html:216
+msgid "Yoshni tanlang"
+msgstr ""
+
+#: .\templates\index.html:217 .\templates\index.html:218
+#: .\templates\index.html:219 .\templates\index.html:220
+msgid "Yosh"
+msgstr ""
+
+#: .\templates\index.html:226
+msgid "Bolaning tug'ilgan sanasi"
+msgstr ""
+
+#: .\templates\index.html:231
+msgid "Manzil"
+msgstr ""
+
+#: .\templates\index.html:236
+msgid "Telefon raqami"
+msgstr ""
+
+#: .\templates\index.html:241 .\templates\index.html:243
+msgid "Dasturni tanlang"
+msgstr ""
+
+#: .\templates\index.html:250
+msgid "Ro'yxatdan o'tishni yuborish"
+msgstr ""
+
+#: .\templates\index.html:269
+msgid "Bizni ziyorat qiling"
+msgstr ""
+
+#: .\templates\index.html:276
+msgid "Bizga qo'ng'iroq qiling"
+msgstr ""
+
+#: .\templates\index.html:277
+msgid "Dushanba-Juma: 7:00 - 18:00"
+msgstr ""
+
+#: .\templates\index.html:283
+msgid "Bizga xat yozing"
+msgstr ""
+
+#: .\templates\index.html:287
+msgid "Bizni kuzatib boring"
+msgstr ""
+
+#: .\templates\index.html:329
+msgid ""
+"2023 yildan beri yosh aqllarni tarbiyalab kelmoqda. Har bir bola yorqin "
+"porlashga loyiq."
+msgstr ""
+
+#: .\templates\index.html:332
+msgid "Tezkor havolalar"
+msgstr ""
+
+#: .\templates\index.html:341
+msgid "Aloqa ma'lumotlari"
+msgstr ""
+
+#: .\templates\index.html:348
+msgid "Rayyon kids Bog'chasi. Barcha huquqlar himoyalangan."
+msgstr ""
