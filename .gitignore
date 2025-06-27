@@ -24,3 +24,4 @@ dist-ssr
 *.sw?
 venv/
 venv3
+*__pycache__/
