@@ -24,4 +24,11 @@ dist-ssr
 *.sw?
 venv/
 venv3
-*__pycache__/
+__pycache__/
+
+app/__pycache__/admin.cpython-313.pyc
+app/__pycache__/apps.cpython-313.pyc
+app/__pycache__/models.cpython-313.pyc
+app/__pycache__/views.cpython-313.pyc
+db.sqlite3
+sad/__pycache__/settings.cpython-313.pyc
