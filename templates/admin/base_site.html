@@ -1,0 +1,11 @@
+{% extends "admin/base.html" %}
+{% load i18n %}
+
+{% block content %}
+    <div style="margin-bottom: 20px;">
+        <h2>{% trans "Statistika" %}</h2>
+        <p>{% trans "Saytga kirganlar soni" %}: {{ total_visits }}</p>
+        <p>{% trans "Ro'yxatdan o'tgan bolalar soni" %}: {{ total_enrollments }}</p>
+    </div>
+    {{ block.super }}
+{% endblock %}

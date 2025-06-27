@@ -37,7 +37,9 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
-    'app'
+    'app',
+    # 'hitcount.apps.CustomHitcountConfig',  # O‘rniga 'hitcount' ni bu bilan almashtiring',
+    # 'hitcount'
 ]
 
 MIDDLEWARE = [

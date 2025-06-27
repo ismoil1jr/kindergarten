@@ -8,6 +8,9 @@ class Program(models.Model):
     def __str__(self):
         return self.name
 
+# models.py
+from django.db import models
+
 class Enrollment(models.Model):
     GENDER_CHOICES = [
         ('male', 'Erkak'),
@@ -23,6 +26,7 @@ class Enrollment(models.Model):
     phone = models.CharField(max_length=20, verbose_name="Telefon raqami")
     program = models.ForeignKey(Program, on_delete=models.SET_NULL, null=True, blank=True)
     ip_address = models.GenericIPAddressField(null=True, blank=True)
+    user_agent = models.CharField(max_length=255, null=True, blank=True, verbose_name="Foydalanuvchi agenti")  # Yangi maydon
     created_at = models.DateTimeField(auto_now_add=True)
     submitted_at = models.DateTimeField(auto_now_add=True)
 
@@ -31,3 +35,12 @@ class Enrollment(models.Model):
     
     def get_child_gender_display(self):
         return dict(self.GENDER_CHOICES).get(self.child_gender, self.child_gender)
+    
+
+class Visit(models.Model):
+    ip_address = models.GenericIPAddressField()
+    user_agent = models.CharField(max_length=255, null=True, blank=True)
+    created_at = models.DateTimeField(auto_now_add=True)
+
+    def __str__(self):
+        return f"Visit from {self.ip_address} at {self.created_at}"

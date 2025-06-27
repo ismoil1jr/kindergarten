@@ -1,6 +1,6 @@
 from django.shortcuts import render, redirect
 from django.contrib import messages
-from .models import Program, Enrollment
+from .models import Program, Enrollment, Visit
 from ipware import get_client_ip
 import logging
 import requests
@@ -18,11 +18,11 @@ def send_telegram_notification(enrollment):
         
         message = (
             "🎉 *Yangi ro'yxatdan o'tish!* 🎉\n\n"
-            f"👨 Ota: *{enrollment.father_name}*\n"
-            f"👩 Ona: *{enrollment.mother_name}*\n"
-            f"🧒 Bola: *{enrollment.child_gender}*, {enrollment.child_age} yosh\n"
-            f"📅 Tug'ilgan sana: *{enrollment.child_dob}*\n"
-            f"📱 Telefon: `{enrollment.phone}`\n"
+            f"👨 Otasing ismi: *{enrollment.father_name}*\n"
+            f"👩 Onasing ismi: *{enrollment.mother_name}*\n"
+            f"🧒 Bolaning ma'lumotlari: *{enrollment.child_gender}*, {enrollment.child_age} yosh\n"
+            f"📅 Bolaning Tug'ilgan sanasi: *{enrollment.child_dob}*\n"
+            f"📱 Telefon raqam: `{enrollment.phone}`\n"
             f"🏠 Manzil: _{enrollment.address}_\n"
             f"🌐 IP: `{enrollment.ip_address}`\n"
             f"⏰ Vaqt: {enrollment.created_at.strftime('%Y-%m-%d %H:%M')}"
@@ -43,11 +43,17 @@ def send_telegram_notification(enrollment):
     except Exception as e:
         logger.error(f"Xabar yuborishda xatolik: {str(e)}")
 
+
 def home(request):
     programs = Program.objects.all()
     
+    # Saytga kirishlarni hisoblash
+    ip, _ = get_client_ip(request)
+    if ip:
+        Visit.objects.create(ip_address=ip, user_agent=request.META.get('HTTP_USER_AGENT', 'Noma\'lum'))
+    total_visits = Visit.objects.count()
+    
     if request.method == 'POST':
-        # Formadan ma'lumotlarni olish
         father_name = request.POST.get('father-name', '').strip()
         mother_name = request.POST.get('mother-name', '').strip()
         child_gender = request.POST.get('child-gender', '').strip()
@@ -57,7 +63,6 @@ def home(request):
         phone = request.POST.get('phone', '').strip()
         program_id = request.POST.get('program', '').strip()
         
-        # Validatsiya
         if not all([father_name, mother_name, child_gender, child_age, child_dob, address, phone]):
             messages.error(request, "Iltimos, barcha majburiy maydonlarni to'ldiring!")
             return render(request, 'index.html', {
@@ -70,12 +75,12 @@ def home(request):
         except Program.DoesNotExist:
             program = None
         
-        # IP manzilni olish
         ip, _ = get_client_ip(request)
         if ip is None:
             ip = request.META.get('REMOTE_ADDR', 'Noma\'lum')
         
-        # Yangi ro'yxat yaratish
+        user_agent = request.META.get('HTTP_USER_AGENT', 'Noma\'lum')
+        
         enrollment = Enrollment.objects.create(
             father_name=father_name,
             mother_name=mother_name,
@@ -85,13 +90,20 @@ def home(request):
             address=address,
             phone=phone,
             program=program,
-            ip_address=ip
+            ip_address=ip,
+            user_agent=user_agent
         )
         
-        # Telegramga bildirishnoma yuborish
         send_telegram_notification(enrollment)
-        
         messages.success(request, "Ro'yxatdan o'tish muvaffaqiyatli yakunlandi!")
         return redirect('home')
     
-    return render(request, 'index.html', {'programs': programs})
+    return render(request, 'index.html', {'programs': programs, 'total_visits': total_visits})
+
+
+
+
+
+
+
+
